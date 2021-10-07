@@ -2,9 +2,71 @@
 
 **Features**
 
-## **랜딩페이지**
-
-- 정적
+- Server
+  - Containerizing(Docker/K8S)
+- CI/CD
+  - Github Action
+  - Tekton
+- EKS / S3 / RDS
+- Rest API on http/2 or GRPC
+- 개발환경 구축
+- 데이터베이스 구축
+- Post API
+  - Add Monitoring Site
+     - PING
+        - Latency
+        - health 
+     - DNS
+        - Latency
+        - IP
+     - HTTP/S
+        - Status Code(2XX,3XX,4XX,5XX)
+        - Throughput
+        - Latency
+     - GRPC
+     - SSH
+     - Mysql
+     - TCP
+     - UDP
+     - Traceroute
+  - Member API
+     - Member Join
+        - Oauth
+     - Login
+        - JWT
+     - Logout
+- Get API
+  - Monitoring Polling
+  - Monitoring Ad-hoc Update
+  - Prometheus Intergration
+- Notification API
+  - Telegram
+  - email
+  - kakaowork
+-  Client
+  - Cli interface(default)
+  - React
+  - d3.js graph
+  - Core UI
+  - Personal Dashboard
+- Agent
+- Probe API
+- PING
+     - Latency
+     - DNS
+        - Latency
+        - IP
+     - HTTP/S
+        - Status Code(2XX,3XX,4XX,5XX)
+        - Throughput
+        - Latency
+     - GRPC
+     - SSH
+     - Mysql
+     - TCP
+     - UDP
+     - Traceroute
+- AWS Lamda
 
 ## **유저**
 
