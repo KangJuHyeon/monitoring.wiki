@@ -88,10 +88,6 @@
 
 **Features**
 
-## **랜딩페이지**
-
-- 애니메이션 효과
-
 ### **Nightmare**
 
 **Features**
