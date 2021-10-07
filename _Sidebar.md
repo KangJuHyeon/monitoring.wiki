@@ -1,3 +1,3 @@
 * Home
-* Planning</n>
+* Planning
   * Requirements
