@@ -1,3 +1,3 @@
-* Home(https://github.com/KangJuHyeon/monitoring/wiki)
-* Planning
-  * Requirements
+- [Home](https://github.com/KangJuHyeon/monitoring/wiki)
+- Planning
+  - Requirements
